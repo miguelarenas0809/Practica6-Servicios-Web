@@ -6,6 +6,11 @@
 Codigos de salida: 0 = todas las invariantes correctas, 1 = hay inconsistencias,
 2 = no se pudo preparar la simulacion (servidor inaccesible, reset rechazado).
 Si el servidor usa ADMIN_TOKEN, definirlo como variable de entorno o con --token.
+
+Despliegue en AWS: https://sa-010a205ea2024401b1676691d99e411e.ecs.us-east-2.on.aws
+Despliegue en GCloud: https://sala-cine-175269517358.us-central1.run.app
+Despliegue en Azure: https://practica6-sala-cine-miguel-ag.azurewebsites.net
+
 """
 import argparse
 import json

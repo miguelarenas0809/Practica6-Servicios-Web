@@ -112,3 +112,9 @@ En cada `push` a `main` y en cada `pull_request`:
 - El estado vive en memoria: se pierde al reiniciar y no escala a varios procesos o instancias.
 - Sin autenticación de clientes: `cliente_id` es declarado por el propio cliente.
 - Servidor de desarrollo de Flask y sin HTTPS: adecuado para práctica local, no para exponerlo a Internet.
+
+## Despliegue en Nube
+
+Despliegue en AWS: https://sa-010a205ea2024401b1676691d99e411e.ecs.us-east-2.on.aws
+Despliegue en GCloud: https://sala-cine-175269517358.us-central1.run.app
+Despliegue en Azure: https://practica6-sala-cine-miguel-ag.azurewebsites.net
